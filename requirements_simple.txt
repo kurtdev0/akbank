@@ -1,0 +1,25 @@
+# Core RAG and LLM packages
+langchain
+langchain-openai
+langchain-community
+openai
+
+# Vector database
+chromadb
+
+# Web UI
+streamlit
+
+# Data processing
+pandas
+numpy
+
+# Text processing
+tiktoken
+
+# Environment management
+python-dotenv
+
+# Additional utilities
+requests
+beautifulsoup4

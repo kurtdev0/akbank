@@ -1,0 +1,30 @@
+# Core RAG and LLM packages
+langchain==0.1.0
+langchain-openai==0.0.5
+langchain-community==0.0.10
+openai==1.6.1
+
+# Vector database
+chromadb==0.4.22
+sentence-transformers==2.7.0
+torch>=2.0.0
+
+# Web UI
+streamlit==1.29.0
+
+# Data processing
+pandas==2.1.4
+numpy==1.24.3
+
+# Text processing
+tiktoken==0.5.2
+
+# Environment management
+python-dotenv==1.0.0
+
+# Local LLM (optional)
+ollama==0.1.9
+
+# Additional utilities
+requests==2.31.0
+beautifulsoup4==4.12.2
